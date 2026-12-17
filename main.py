@@ -1,6 +1,21 @@
 #!/usr/bin/env python3
 """Entry generator for The Funniest 2030 Prediction in One Line.
 
+Why the joke works: the humour comes from a sharp, specific contrast
+between near-future machine competence and timeless human incompetence.
+In 2030 a car parallel parking itself in 8 seconds is entirely
+believable -- self-parking is already arriving -- so the setup reads as
+a plausible prediction rather than science fiction. The punchline then
+flips the power dynamic: the car, having just performed a manoeuvre
+many drivers dread, politely asks why folding one fitted sheet takes
+its owner 20 minutes. The two numbers do the heavy lifting -- 8 seconds
+of flawless automation against 20 minutes of wrestling elastic corners
+-- and fitted sheets are a universally recognised, wholesome domestic
+struggle, so almost every reader has personally lost that fight. The
+car is not mocking or threatening; it is genuinely puzzled, which keeps
+the tone warm and self-deprecating instead of dystopian, and the single
+sentence keeps the prediction punchy enough to land in one read.
+
 Writes the exact one-line entry to <MAKEFUN_OUTPUT_DIR or /output>/entry.txt
 with no trailing newline, validates length, and verifies the read-back.
 Stdlib only.
